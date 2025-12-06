@@ -1,0 +1,5 @@
+# This tells Git to IGNORE these files
+.env
+*.env
+.env.local
+.env.production
